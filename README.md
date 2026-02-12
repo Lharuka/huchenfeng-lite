@@ -2,6 +2,7 @@
 
 - 基于 LoRA (Low-Rank Adaptation) 技术对 Qwen2.5-1.5B-Instruct 模型进行高效微调，训练出具有特定人物说话风格的中文对话模型。
 - 根据项目[**户晨风大模型**](https://github.com/tinymindkin/huchenfeng)开发。
+- 没有使用 [**LlamaFactory**](https://github.com/hiyouga/LlamaFactory) 微调，并非不想用，而是在某些算力平台很难配置环境。
 - 大部分代码和 readme 由 **KIMI Code** 生成，但目前看来 kimi-k2.5 生成完整的大模型微调脚本的能力很差，需要反复拷打和甄别，坑点不限于：
   
     - 知识库过时，使用各种已弃用的参数，例如 transformers 的 Trainer 类的 tokenizer 参数，每次代码生成都是如此；
